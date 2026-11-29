@@ -8,6 +8,8 @@ sorting 2.exe
 sorting 1.exe
 .vscode/
 union_of_2array.exe
+Leaders_in_an_array.exe
+intersection_of_two_sorted_arrays.exe
 # Prerequisites
 *.d
 
